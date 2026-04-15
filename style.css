@@ -1,0 +1,25 @@
+body{
+background-color: cornsilk;
+
+border: 10px solid red;
+      padding: 40px;
+      margin: 40px;
+
+}
+div{
+    background-color: aquamarine;
+    padding: 20px;
+    box-shadow: thistle;
+
+}
+h1{
+    background-color: blueviolet;
+}
+.titulo{
+    text-align: center;
+}
+img{
+    text-align: center;
+    white height: 50px
+    ;
+}
